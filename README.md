@@ -37,7 +37,7 @@ Train the model over multiple epochs, tracking loss.
 ## PROGRAM
 
 ### Name:  Srimegananthan 
-### Register Number: 212224100029
+### Register Number:212224230273
 ```python
 import pandas as pd
 import torch
